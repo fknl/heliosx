@@ -1,0 +1,64 @@
+[
+  {
+    "uuid": "8f1e2b4c-9a3d-4e7b-b0c1-f2a3d4e5f6a7",
+    "multipleAnswer": false,
+    "question": "Is your heart healthy enough for sexual activity?",
+    "choice": [
+      {
+        "id": 1,
+        "answer": "YES"
+      },
+      {
+        "id": 2,
+        "answer": "NO"
+      }
+    ],
+    "answers": [
+      1
+    ]
+  },
+  {
+    "uuid": "d52a71c8-e93b-4c2a-9f1e-3a4b5c6d7e8f",
+    "multipleAnswer": false,
+    "question": "Do you have high blood pressure?",
+    "choice": [
+      {
+        "id": 1,
+        "answer": "YES"
+      },
+      {
+        "id": 2,
+        "answer": "NO"
+      }
+    ],
+    "answers": [
+      2
+    ]
+  },
+  {
+    "uuid": "2b9c3d4e-5f6a-4b7c-8d9e-0f1a2b3c4d5e",
+    "multipleAnswer": true,
+    "question": "Please choice experience any of the following? ",
+    "choice": [
+      {
+        "id": 1,
+        "answer": "Chest Pain"
+      },
+      {
+        "id": 2,
+        "answer": "Sudden loss of vision or hearing"
+      },
+      {
+        "id": 3,
+        "answer": "Difficulty Breathing"
+      },
+      {
+        "id": 4,
+        "answer": "None of above"
+      }
+    ],
+    "answers": [
+      4
+    ]
+  }
+]
